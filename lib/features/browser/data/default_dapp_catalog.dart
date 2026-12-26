@@ -651,6 +651,15 @@ const defaultDappCatalog = [
     isDefault: true,
   ),
   DappEntry(
+    id: 'bitpont-eth',
+    name: 'Bitpont ETH Staking',
+    url: 'https://www.bitpont.com/earn/ethereum/stake/',
+    category: DappCategory.staking,
+    supportedChainIds: ['1'],
+    isFavorite: false,
+    isDefault: true,
+  ),
+  DappEntry(
     id: 'berapaw',
     name: 'BeraPaw',
     url: 'https://www.berapaw.com',

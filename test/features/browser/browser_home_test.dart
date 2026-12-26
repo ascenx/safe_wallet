@@ -308,6 +308,7 @@ void main() {
           'HashKing',
           'Pell Network',
           'Lido Impact Staking',
+          'Bitpont ETH Staking',
           'BeraPaw',
           'Meta Pool mpSOL',
           'Tranchess Ether',
